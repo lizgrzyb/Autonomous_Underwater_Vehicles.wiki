@@ -40,4 +40,10 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
     * Overseeing integration of research, writing, and presentations into a complete final deliverable
     * Liaising with code development lead to keep communication open between research and development
 
+### File Storage
+
+Please save papers and research in this shared RefWorks folder. RefWorks is a citation manager provided to all JHU students.
+https://refworks.proquest.com/public-share/dTdpsViQpSl9ZN06Yi9qlQh7MouKJd4ekfnyjPSnSnmx
+
+
 
