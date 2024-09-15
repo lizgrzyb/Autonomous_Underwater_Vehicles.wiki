@@ -6,6 +6,6 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
 
 * Underwater Vehicle Physics
 * Underwater Vehicle Systems/Cyber Attacks 
-* AI Systems and Navigation
+* AI Systems
 * Code Development Lead
 * Project Management/Research Lead - Liz
