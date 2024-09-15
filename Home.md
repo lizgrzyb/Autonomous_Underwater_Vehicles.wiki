@@ -29,7 +29,7 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
     * Giving project updates in class
     * Meeting with our professor when needed
     * Developing a project timeline, project roles, and file storage/documentation procedures
-    * Resolving workload issues, and interpersonal conflict
+    * Resolving workload issues/imbalances, and interpersonal conflict
     * Leading research, paper writing, and presentation development
     * Assigning research/writing/presentation development tasks (also as issues on github for tracking purposes)
     * Overseeing integration of research, writing, and presentations into a complete final deliverable
