@@ -8,5 +8,5 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
 * Underwater Vehicle Systems/Cyber Attacks 
 * AI Systems
 * Code Development Lead
-* * dfs
+ * dfs
 * Project Management/Research Lead - Liz
