@@ -4,9 +4,35 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
 
 ### Project Roles
 
-* Underwater Vehicle Physics
-* Underwater Vehicle Systems/Cyber Attacks 
-* AI Systems
-* Code Development Lead
-    * Understanding 
-* Project Management/Research Lead - Liz
+* Specialist - Underwater Vehicle Physics: 
+    * 
+* Specialist - Underwater Vehicle Systems/Threats: 
+    * Conducting research on common underwater vehicle systems (navigation, weapons, etc..) and relevant threats (cyber attacks, and physical threats) to those systems
+    * Defining relevant systems to model on the project, and threats to include in model
+    * Collaborating with other specialists as needed
+    * Working with the code development lead to implement relevant systems and threats in the model
+    * Working with the research lead to develop relevant paper and presentation sections
+* Specialist - AI Systems:
+    * Conducting research on relevant AI and ML systems applicable to the project
+    * Defining where AI/ML systems need to be implemented on the project
+    * Collaborating with other specialists as needed
+    * Working with the code development lead to implement AI/ML systems
+    * Working with the research lead to develop relevant paper and presentation sections
+* Code Development Lead:
+    * Researching existing code from autonomous ships project
+    * Researching other relevant code bases, applicable packages, and tools
+    * Leading code development and adaptation
+    * Assigning code development tasks to other team members (including creating and closing code related issues on github)
+    * Overseeing integration of code, tools, and documentation into a complete final deliverable
+    * Liaising with team lead/research lead to communicate project updates, and keep communication open between research and development
+* Team Lead/Research Lead: Liz
+    * Giving project updates in class
+    * Meeting with our professor when needed
+    * Developing a project timeline, project roles, and file storage/documentation procedures
+    * Resolving workload issues, and interpersonal conflict
+    * Leading research, paper writing, and presentation development
+    * Assigning research/writing/presentation development tasks (also as issues on github for tracking purposes)
+    * Overseeing integration of research, writing, and presentations into a complete final deliverable
+    * Liaising with code development lead to keep communication open between research and development
+
+
