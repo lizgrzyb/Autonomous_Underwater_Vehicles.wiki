@@ -45,7 +45,7 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
 1. **Research References**: Please save papers and research in this shared RefWorks folder. RefWorks is a citation manager provided to all JHU students. https://refworks.proquest.com/public-share/dTdpsViQpSl9ZN06Yi9qlQh7MouKJd4ekfnyjPSnSnmx
 2. **Paper and Presentation**: Papers and presentations we develop will be saved here: https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/egrzyb1_jh_edu/Documents/EN.650.621%20-%20Autonomous%20Underwater%20Vehicles?csf=1&web=1&e=g6T2uw
 3. **Code**: All code for this project should be stored in this github repo
-4. **Issue Tracking**: Please use the Github Project associated with this repo to track issues and milestones (and close them out).
+4. **Issue Tracking**: Please use the Github Project associated with this repo to track issues and milestones.
 
 
 
