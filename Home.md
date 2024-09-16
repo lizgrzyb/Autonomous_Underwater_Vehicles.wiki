@@ -27,11 +27,6 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
     * Overseeing integration of code, tools, and documentation into a complete final deliverable
     * Liaising with team lead/research lead to communicate project updates, and keep communication open between research and development
 * Research Lead: Liz Grzyb
-    * Overseeing the project delivery
-    * Giving project updates in class
-    * Meeting with our professor when needed
-    * Developing a project timeline, project roles, and file storage/documentation procedures
-    * Resolving workload issues/imbalances, project timeline challenges, and interpersonal conflict
     * Leading research, paper writing, and presentation development
     * Assigning research/writing/presentation development tasks
     * Overseeing integration of research, writing, and presentations into a complete final deliverable
