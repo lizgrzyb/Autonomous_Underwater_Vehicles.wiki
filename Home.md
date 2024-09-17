@@ -6,7 +6,7 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
 Leads are designated for each task area, but the expectation is that each group member contributes to every area of the project.
 
 
-**Underwater Vehicle Physics **
+** Underwater Vehicle Physics **
 Lead: Atharva 
 
 * Conducting research on underwater vehicle physics to be simulated in the model 
