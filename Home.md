@@ -6,7 +6,7 @@ Welcome to the Autonomous_Underwater_Vehicles wiki!
 Leads are designated for each task area, but the expectation is that each group member contributes to every area of the project.
 
 
-** Underwater Vehicle Physics **
+** Underwater Vehicle Physics**
 Lead: Atharva 
 
 * Conducting research on underwater vehicle physics to be simulated in the model 
@@ -15,7 +15,7 @@ Lead: Atharva
 * Working with the research lead to develop relevant paper and presentation sections 
 
 
-**Underwater Vehicle Systems/Threats: **
+**Underwater Vehicle Systems/Threats:**
 Lead: Rishi  
 
 * Conducting research on common underwater vehicle systems (navigation, weapons, etc..) and relevant threats (cyber attacks, and physical threats) to those systems 
@@ -24,7 +24,7 @@ Lead: Rishi
 * Working with the research lead to develop relevant paper and presentation sections 
  
 
-**AI Systems: **
+**AI Systems:**
 Lead: 
 
 * Conducting research on relevant AI and ML systems applicable to the project 
@@ -33,7 +33,7 @@ Lead:
 * Working with the research lead to develop relevant paper and presentation sections 
 
 
-**Code Development Lead: **
+**Code Development Lead:**
 Lead: Zeyin 
 
 * Researching existing code from autonomous ships project 
@@ -44,7 +44,7 @@ Lead: Zeyin
 * Liaising with team lead/research lead to communicate project updates, and keep communication open between research and development 
  
 
-Research Lead: 
+**Research Lead:**
 Lead: Liz Grzyb 
 
 * Leading research, paper writing, and presentation development
