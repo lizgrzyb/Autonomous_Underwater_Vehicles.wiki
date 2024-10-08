@@ -1,13 +1,13 @@
 ### Introduction
 Welcome to the Autonomous_Underwater_Vehicles wiki!
 
-** Team Members: ** Liz Grzyb (Team Lead), Zeyin Zhang, Rishi Bothra, Atharva Nitin Chaudhari
+**Team Members:** Liz Grzyb (Team Lead), Zeyin Zhang, Rishi Bothra, Atharva Nitin Chaudhari
 
 ### Key Project Task Areas 
 Leads are designated for each task area, but the expectation is that each group member contributes to every area of the project.
 
 
-** Underwater Vehicle Physics**
+**Underwater Vehicle Physics**
 
 Lead: Atharva Nitin Chaudhari
 
