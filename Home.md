@@ -8,7 +8,7 @@ Leads are designated for each task area, but the expectation is that each group 
 
 ** Underwater Vehicle Physics**
 
-Lead: Atharva 
+Lead: Atharva Nitin Chaudhari
 
 * Conducting research on underwater vehicle physics to be simulated in the model 
 * Defining equations or packages relevant to underwater vehicle physics to include or implement in the model 
@@ -18,7 +18,7 @@ Lead: Atharva
 
 **Underwater Vehicle Systems/Threats:**
 
-Lead: Rishi  
+Lead: Rishi Bothra
 
 * Conducting research on common underwater vehicle systems (navigation, weapons, etc..) and relevant threats (cyber attacks, and physical threats) to those systems 
 * Defining relevant systems to model on the project, and threats to include in model 
@@ -28,7 +28,7 @@ Lead: Rishi
 
 **AI Systems:**
 
-Lead: 
+Lead: Liz Grzyb
 
 * Conducting research on relevant AI and ML systems applicable to the project 
 * Defining where AI/ML systems need to be implemented on the project 
@@ -38,7 +38,7 @@ Lead:
 
 **Code Development Lead:**
 
-Lead: Zeyin 
+Lead: Zeyin Zhang
 
 * Researching existing code from autonomous ships project 
 * Researching other relevant code bases, applicable packages, and tools 
