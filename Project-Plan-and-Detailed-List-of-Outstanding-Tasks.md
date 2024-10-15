@@ -68,11 +68,11 @@ The purpose of this document is to outline outstanding work, help develop a road
 
 
 
-**Critical Questions (Preventing us from moving forward in some capacity):**
+### Critical Questions (Preventing us from moving forward in some capacity):
 
 (add questions for Dr. Watkins here)
 
-**General Questions (That will need to be answered, but not as urgently):**
+### General Questions (That will need to be answered, but not as urgently):
 
 (add general questions here)
 
